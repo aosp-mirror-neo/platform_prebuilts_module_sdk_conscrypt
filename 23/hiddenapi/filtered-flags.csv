@@ -36,10 +36,6 @@ Landroid/net/ssl/SSLSockets;->exportKeyingMaterial(Ljavax/net/ssl/SSLSocket;Ljav
 Landroid/net/ssl/SSLSockets;->isSupportedSocket(Ljavax/net/ssl/SSLSocket;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/ssl/SSLSockets;->setEchConfigList(Ljavax/net/ssl/SSLSocket;Landroid/net/ssl/EchConfigList;)V,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/ssl/SSLSockets;->setUseSessionTickets(Ljavax/net/ssl/SSLSocket;Z)V,core-platform-api,public-api,sdk,system-api,test-api
-Landroid/security/NetworkSecurityPolicy$1;->getDomainEncryptionMode(Ljava/lang/String;)I,blocked,core-platform-api
-Landroid/security/NetworkSecurityPolicy$1;->isCertificateTransparencyVerificationRequired(Ljava/lang/String;)Z,blocked,core-platform-api
-Landroid/security/NetworkSecurityPolicy$1;->isCleartextTrafficPermitted()Z,blocked,core-platform-api
-Landroid/security/NetworkSecurityPolicy$1;->isCleartextTrafficPermitted(Ljava/lang/String;)Z,blocked,core-platform-api
 Landroid/security/NetworkSecurityPolicy;->DOMAIN_ENCRYPTION_MODE_DISABLED:I,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/NetworkSecurityPolicy;->DOMAIN_ENCRYPTION_MODE_ENABLED:I,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/NetworkSecurityPolicy;->DOMAIN_ENCRYPTION_MODE_OPPORTUNISTIC:I,core-platform-api,public-api,sdk,system-api,test-api
@@ -51,7 +47,6 @@ Landroid/security/NetworkSecurityPolicy;->isCertificateTransparencyVerificationR
 Landroid/security/NetworkSecurityPolicy;->isCleartextTrafficPermitted()Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/NetworkSecurityPolicy;->isCleartextTrafficPermitted(Ljava/lang/String;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/NetworkSecurityPolicy;->setCleartextTrafficPermitted(Z)V,blocked,core-platform-api
-Landroid/security/NetworkSecurityPolicy;->toConscryptNetworkSecurityPolicy()Lcom/android/org/conscrypt/ConscryptNetworkSecurityPolicy;,blocked,core-platform-api
 Landroid/security/OverlayNetworkSecurityPolicy;->isCertificateTransparencyVerificationRequired(Ljava/lang/String;)Z,blocked,core-platform-api
 Landroid/security/OverlayNetworkSecurityPolicy;->isCleartextTrafficPermitted()Z,blocked,core-platform-api
 Landroid/security/OverlayNetworkSecurityPolicy;->isCleartextTrafficPermitted(Ljava/lang/String;)Z,blocked,core-platform-api
@@ -74,7 +69,6 @@ Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda
 Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda24;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda25;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda26;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
-Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda27;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda2;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda3;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/security/conscrypt/internal/CustomFeatureFlags$$ExternalSyntheticLambda4;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
